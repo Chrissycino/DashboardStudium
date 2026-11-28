@@ -1,0 +1,319 @@
+{
+  "name": "Angewandte Künstliche Intelligenz",
+  "start_datum": "2026-04-01",
+  "end_datum": "2029-03-31",
+  "ziel_notendurchschnitt": "3.0",
+  "ziel_gesamt_ects": 180,
+  "semester": [
+    {
+      "nummer": 1,
+      "module": [
+        {
+          "name": "Artificial Intelligence",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "BESTANDEN",
+          "note": "3.0",
+          "datum": "2026-07-15"
+        },
+        {
+          "name": "Analysis",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "BESTANDEN",
+          "note": "4.0",
+          "datum": "2026-08-20"
+        },
+        {
+          "name": "Wissenschaftl. Arbeiten",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "BESTANDEN",
+          "note": "1.7",
+          "datum": "2026-09-10"
+        },
+        {
+          "name": "Programmierung Python",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "BESTANDEN",
+          "note": "1.7",
+          "datum": "2026-10-14"
+        },
+        {
+          "name": "Projekt OofPP",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "IN_BEARBEITUNG",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Projekt AI Fluency",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "IN_BEARBEITUNG",
+          "note": null,
+          "datum": null
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "module": [
+        {
+          "name": "Deskriptive Statistik",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "BESTANDEN",
+          "note": "1,3",
+          "datum": "2026-11-07"
+        },
+        {
+          "name": "Induktive Statistik",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Lineare Algebra",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Cloud Computing",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Projekt Cloud Computing",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Kolabortives Arbeiten",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "IN_BEARBEITUNG",
+          "note": null,
+          "datum": null
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "module": [
+        {
+          "name": "Supervised Learning",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Feature Engineering",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Neuronale Netze",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Computer Vision",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Projekt Computer Vision",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Wahlpflicht D",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "module": [
+        {
+          "name": "Reinforcement Learning",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Datenschutz & IT-Sicherheit",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Ethische & rechtliche Aspekte",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "NLP",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Projekt NLP",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Wahlpflicht D",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "module": [
+        {
+          "name": "Projekt Edge AI",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Seminar Ethische Innovation",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Wahlpflicht A",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Wahlpflicht B",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Wahlpflicht B",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Wahlpflicht D",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        }
+      ]
+    },
+    {
+      "nummer": 6,
+      "module": [
+        {
+          "name": "Model Engineering",
+          "ects": 5,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Wahlpflicht C",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Wahlpflicht C",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Wahlpflicht D",
+          "ects": 5,
+          "ist_wahlpflicht": true,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        },
+        {
+          "name": "Bachelorarbeit",
+          "ects": 10,
+          "ist_wahlpflicht": false,
+          "status": "OFFEN",
+          "note": null,
+          "datum": null
+        }
+      ]
+    }
+  ]
+}
